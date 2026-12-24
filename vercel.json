@@ -1,0 +1,9 @@
+{
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/planner", "destination": "/index.html" },
+    { "source": "/batch", "destination": "/index.html" },
+    { "source": "/calendars", "destination": "/index.html" },
+    { "source": "/guide", "destination": "/index.html" }
+  ]
+}
